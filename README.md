@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:36BCF7&height=200&section=header&text=Shahjaz%20Saleem&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20Digital%20Solutions&descAlignY=60&descSize=16" width="100%" />
@@ -28,9 +27,9 @@ I'm passionate about building web applications, mobile applications, backend sys
 
 - 💼 Working at **D4DX Innovations**
 - 🌐 Developing full-stack applications using the MERN stack.
-- 📱 Building cross-platform applications with Flutter.
+- 📱 Building cross-platform applications with Flutter and testing them on real Android devices.
 - ⚙️ Experienced with REST APIs, authentication and database integrations.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🤖 Exploring Artificial Intelligence and Machine Learning, and using AI-assisted tooling (Claude Code) in my daily workflow.
 - 🚀 Interested in scalable architecture and solving real-world problems.
 
 ---
@@ -59,7 +58,7 @@ I'm passionate about building web applications, mobile applications, backend sys
 
 ### Tools & Technologies
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,cloudflare,figma" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,cloudflare,figma,firebase,powershell" />
 </p>
 
 ---
@@ -79,7 +78,9 @@ Working on real-world web, mobile and backend applications.
 - Push notifications and Firebase integrations
 - Database design and migrations
 - Testing, debugging and production fixes
+- Real-device Android testing (adb) and release support
 - CI/CD and application deployment
+- AI-assisted development workflows (Claude Code, codebase knowledge graphs)
 
 **Technologies:** MERN Stack, Flutter, Node.js, Express.js, PostgreSQL and REST APIs.
 
@@ -87,10 +88,15 @@ Working on real-world web, mobile and backend applications.
 
 | Project | Description |
 |---|---|
-| Huda Welfare | Multi-tenant welfare management application with organisation-level access control. |
-| Election Portal | Election management system with voter workflows and role-based permissions. |
-| Hisaabi | Personal tracking application with AI integrations and notifications. |
-| Quran Applications | Mobile application development, integrations and release support. |
+| Hisaabi (mobile) | Flutter Muslim activity-monitor app: prayer times, Quran, Tasbih, daily Duas, Qibla, tracker and groups, with push notifications and AI integrations. |
+| Hisaabi Web | Next.js / TypeScript web version of Hisaabi with Firebase sign-in and an API proxy. |
+| Hisaabi Landing | React + TypeScript + Vite marketing and support site for Hisaabi. |
+| Mahal Connect | Flutter community (mahal) management app with role-based dashboards, local Drift database and REST API sync. |
+| Mahallu Management | Backend API and admin CMS for a community-management platform. |
+| ERP Web App | ERP web application for a media company, built with Next.js and Firebase. |
+| D4DX website | Company website on Next.js, deployed on Cloudflare. |
+| Client Website | Marketing website for a wellness client with rich animations (HTML, CSS, JS). |
+| Quran Applications | Mobile application development, integrations and release support (incl. Message of Quran). |
 
 ---
 
