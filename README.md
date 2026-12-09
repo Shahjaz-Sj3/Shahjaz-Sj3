@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:36BCF7&height=200&section=header&text=Shahjaz%20Saleem&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20Digital%20Solutions&descAlignY=60&descSize=16" width="100%" />
+<img src="assets/hero.svg" alt="Shahjaz Saleem - Full-Stack Developer" width="100%" />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;MERN+Stack+%7C+Flutter+%7C+Python;Building+Real-World+Applications;Always+Learning.+Always+Building." alt="Typing SVG" />
-</a>
+<br/>
+
+**Kerala, India &nbsp;·&nbsp; D4DX Innovations &nbsp;·&nbsp; MERN &nbsp;·&nbsp; Flutter &nbsp;·&nbsp; Python**
 
 <p>
 <a href="https://github.com/Shahjaz-Sj3">
@@ -92,10 +92,10 @@ Working on real-world web, mobile and backend applications.
 | Hisaabi Web | Next.js / TypeScript web version of Hisaabi with Firebase sign-in and an API proxy. |
 | Hisaabi Landing | React + TypeScript + Vite marketing and support site for Hisaabi. |
 | Mahal Connect | Flutter community (mahal) management app with role-based dashboards, local Drift database and REST API sync. |
-| Mahallu Management | Backend API and admin CMS for a community-management platform. |
-| ERP Web App | ERP web application for a media company, built with Next.js and Firebase. |
+| Mahallu Management (API + CMS) | Backend API and admin CMS behind Mahal Connect: auth rules, notifications, change requests and per-Mahallu settings. |
+| D4 Media ERP | Next.js + Firebase ERP for a multi-company media business: staff, leave, accounting, invoicing and role-based access. |
 | D4DX website | Company website on Next.js, deployed on Cloudflare. |
-| Client Website | Marketing website for a wellness client with rich animations (HTML, CSS, JS). |
+| Akam Mind Care | Marketing site for a client with luxury animations, built in HTML, CSS and JS. |
 | Quran Applications | Mobile application development, integrations and release support (incl. Message of Quran). |
 
 ---
