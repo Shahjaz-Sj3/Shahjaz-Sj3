@@ -1,134 +1,162 @@
-# Hi, I'm Shahjaz Saleem 
 
-### Full-Stack Developer | MERN | Python | Flutter | AI/ML
+<div align="center">
 
-I'm a Full-Stack Developer focused on building modern web and mobile
-applications, backend systems, and AI-powered solutions.
+# Hey, I'm Shahjaz Saleem 👋
 
-Currently working at **D4DX Innovations**, where I contribute to
-production-oriented applications across web, mobile, and backend systems.
+### Full-Stack Developer | MERN Stack | Flutter | Python
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Applications;Developing+Scalable+Backend+Systems;Exploring+AI-Powered+Solutions;Turning+Ideas+Into+Working+Software" />
 
-##  What I Work With
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Shahjaz-Sj3&style=flat-square&color=blue" />
+</p>
 
-### Frontend
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Tailwind CSS
-- Bootstrap
-- Flutter
-
-### Backend
-- Node.js
-- Express.js
-- Python
-- Django
-- Flask
-- REST APIs
-
-### Databases
-- MongoDB
-- PostgreSQL
-- MySQL
-- SQLite
-
-### AI / ML
-- Machine Learning
-- Recommendation Systems
-- TF-IDF
-- Cosine Similarity
-- AI/LLM API Integration
-- RAG
-
-### Tools
-- Git
-- GitHub
-- VS Code
-- Docker
-- Postman
+</div>
 
 ---
 
-##  Featured Projects
+## 👨‍💻 About Me
 
-###  AI Job Portal
-AI-powered job platform built with the MERN stack featuring
-AI-assisted resume processing and job matching.
+I'm a Full-Stack Developer passionate about building practical web applications, mobile applications and backend systems.
 
-**Tech:** React.js • Node.js • Express.js • MongoDB • AI/LLM APIs
-
----
-
-###  Cinescope+
-Movie recommendation platform built with Python and Flask.
-
-Features include content-based recommendation using TF-IDF and
-cosine similarity, TMDB API integration, and a Netflix-inspired UI.
-
-**Tech:** Python • Flask • Machine Learning • TMDB API • SQLite
+- 💼 Working at **D4DX Innovations**
+- 🌐 Building applications using the MERN stack.
+- 📱 Developing cross-platform applications with Flutter.
+- ⚙️ Working with REST APIs, authentication and database integrations.
+- 🤖 Exploring AI integrations and machine learning applications.
+- 🚀 Interested in scalable architecture, clean code and real-world problem solving.
 
 ---
 
-###  Sportify
-Django-based turf booking management system.
+## 🛠️ Tech Stack
 
-**Tech:** Python • Django • SQLite • HTML • CSS • JavaScript
+**Languages**
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,python,dart,java,html,css" />
+</p>
 
-###  Vote+
-Election management platform supporting role-based workflows,
-election management, nominee handling, voter workflows,
-dashboards, and result management.
+**Frontend & Mobile**
 
-**Tech:** MERN • REST APIs • Role-Based Access Control
+<p>
+<img src="https://skillicons.dev/icons?i=react,flutter,tailwind,bootstrap" />
+</p>
 
----
+**Backend**
 
-##  Professional Experience
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask" />
+</p>
 
-**D4DX Innovations**
+**Databases**
 
-Full-Stack Developer
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite" />
+</p>
 
-Working across web, mobile, and backend applications using
-MERN, Flutter, Node.js, Express.js, PostgreSQL, and REST APIs.
+**Tools & Deployment**
 
-Areas I've worked on include:
-
-- Multi-tenant architecture
-- Role-based access control
-- REST API development
-- Push notifications
-- AI integrations
-- Database migrations
-- Testing & debugging
-- Performance improvements
-- Production issue investigation
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,cloudflare,figma" />
+</p>
 
 ---
 
-##  GitHub Activity
+## 💼 Professional Experience
 
-I actively work on software projects and contribute to
-production-oriented applications.
+### Full-Stack Developer — D4DX Innovations
+
+Working across web, mobile and backend development.
+
+**Areas of experience:**
+
+- Multi-tenant application architecture
+- Role-based access control (RBAC)
+- REST API development and integration
+- Flutter application development
+- Push notifications and Firebase integrations
+- Database management and migrations
+- Testing, debugging and production fixes
+- CI/CD and application deployment
+
+**Technologies:** React, Node.js, Express.js, MongoDB, Flutter, PostgreSQL and REST APIs.
 
 ---
 
-##  Connect With Me
+## 🚀 Featured Projects
 
-- LinkedIn: [Shahjaz Saleem](https://www.linkedin.com/in/shahjaz-saleem-3a748227b/)
-- GitHub: [Shahjaz-Sj3](https://github.com/Shahjaz-Sj3)
+### 1. HireMind AI — AI Job Portal
+
+A MERN-based job portal with AI-powered resume assistance and job-related features.
+
+**Tech:** React, Node.js, Express.js, MongoDB, AI APIs.
+
+🔗 [Source Code](https://github.com/Shahjaz-Sj3/ai-job-portal)
+
+### 2. Cinescope+ — Movie Recommendation System
+
+A movie recommendation application using machine learning and content-based filtering.
+
+**Tech:** Python, Flask, SQLite, TF-IDF, Cosine Similarity, TMDB API.
+
+🔗 [Source Code](https://github.com/Shahjaz-Sj3/Movie-Recommendation-System-using-Machine-Learning)
+
+### 3. Sportify — Turf Booking System
+
+A Django-based turf booking and management application with user and owner workflows.
+
+**Tech:** Python, Django, SQLite, HTML, CSS, JavaScript.
+
+🔗 [Source Code](https://github.com/Shahjaz-Sj3/Turf-Booking)
+
+### 4. Professional Development Projects
+
+- **Huda Welfare:** Multi-tenant application with organisation-level access control.
+- **Election Portal:** MERN-based election management and voter workflows.
+- **Hisaabi:** Personal cycle tracking application with AI integrations.
 
 ---
 
-###  Currently Learning
+## 📊 GitHub Statistics
 
-- Advanced Backend Architecture
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shahjaz-Sj3&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahjaz-Sj3&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Shahjaz-Sj3&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shahjaz-Sj3&theme=tokyo-night&hide_border=true" width="100%" />
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Backend Development
 - System Design
-- AI Engineering
-- RAG & LLM Applications
-- Scalable Full-Stack Systems
+- Scalable Application Architecture
+- AI Engineering and LLM Integrations
+- Software Testing and Best Practices
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+<a href="https://github.com/Shahjaz-Sj3">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+<div align="center">
+
+### "Building today what I imagined yesterday."
+
+</div>
